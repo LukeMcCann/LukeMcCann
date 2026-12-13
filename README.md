@@ -131,6 +131,17 @@
 <ul>
 <li>
 <details>
+    <summary>Leading Guardian Award</summary>
+
+- Issued: 10th December 2026
+- Issuer: CloudGuard
+
+<img src="./assets/images/lukemccann_2026-12-10_LeadingGuardian_Award.jpg" alt="CloudGuard 2026 Leading Guardian Award" width="200" />
+
+</details>
+</li>
+<li>
+<details>
     <summary>TicketMaster Award</summary>
 
 - Issued: 17th December 2021
@@ -155,12 +166,6 @@ $ cat ~/.now
  status   : actively shipping
 ─────────────────────────────────────────
 ```
-
-<hr>
-
-### Listening To 🎧
-
-![Spotify](https://novatorem-code-of-the-crescent.vercel.app/api/spotify)
 
 <hr>
 
